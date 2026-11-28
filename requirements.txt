@@ -1,0 +1,13 @@
+# Python 3.12 (tested on Windows 11, CPU only)
+# Install with:  .venv\Scripts\python -m pip install -r requirements.txt
+ultralytics==8.4.220     # YOLOv8 detection + built-in ByteTrack tracker
+torch==2.15.0            # deep learning backend used by ultralytics
+torchvision==0.29.2
+lapx==0.13.1             # linear assignment solver that ByteTrack needs
+opencv-python==5.1.0.95  # reading video frames, drawing boxes
+numpy==2.5.5
+pandas==3.1.1            # building flow.csv
+matplotlib==3.11.2       # plots for the report
+yt-dlp==2026.11.23       # downloading traffic footage
+pillow==13.0.0           # text and drawing for the demo video
+imageio-ffmpeg==0.8.2    # bundled ffmpeg used to compress the demo video

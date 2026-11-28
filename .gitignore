@@ -1,0 +1,25 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Videos and large media (download them again with yt-dlp, do not commit)
+*.mp4
+*.mkv
+*.webm
+*.avi
+*.mov
+data/raw/*
+!data/raw/.gitkeep
+
+# Model weights (ultralytics downloads them automatically)
+*.pt
+*.onnx
+runs/
+
+# Editor / OS clutter
+.vscode/
+.DS_Store
+Thumbs.db
